@@ -9,6 +9,7 @@ Taal in code, commentaar en app: Nederlands, informeel (je/jij). Toon van de inh
 - `supabase/advent/index.ts` is de serverfunctie (Supabase-project family-crazy-advent). Wijzigingen daar worden apart gedeployed.
 - Meldingen: `sw.js` (alleen push, geen cache). VAPID-sleutels en het cron-geheim staan in tabel `advent_geheim` (RLS aan, geen policies), nooit in de repo. pg_cron-taak `advent-dagmelding` stuurt 1-26 december om 07:05.
 - `#gast` is de rondleiding met een verzonnen gezin; `Bekijk als` in het beheer is meekijken zonder opslaan.
+- Beheer: tabbladen Planning / Post & wensen / Gezin / Extra. Planning = planbord (dagen × personen); tik = bewerken in een venster, vasthouden en slepen = verplaatsen.
 
 ## Vaste regels
 - Persoonsgegevens, foto's en video's van het gezin komen nooit in deze repo; alleen in Supabase (database of kluis `advent-media`).
