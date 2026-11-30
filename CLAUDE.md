@@ -17,3 +17,5 @@ Taal in code, commentaar en app: Nederlands, informeel (je/jij). Toon van de inh
 - Gezinsleden zien alleen hun eigen raampjes en geen toekomstige; die controle zit in de serverfunctie, niet alleen in de app.
 - Geen tracking, geen externe scripts of fonts behalve Google Fonts zonder dat de privacy-bewaker het heeft getoetst.
 - Agents in `.claude/agents/` bereiden voor en controleren; Griëtte beslist.
+- Kerstdiner (menu, taken, wensen, meenemen) staat uit via `KERSTDINER = false` in kalender.html; later terug met een poll.
+- Spelletjes: `OPENMAKEN` (gewoon openmaken) en `ONTGRENDEL` (eerst spelen). Het planbord toont per kaartje welk spelletje het is.
